@@ -28,10 +28,10 @@ jobs:
         run: |
           mkdir -p Payload
           cp -r build/Build/Products/Release-iphoneos/Reloc.app Payload/
-          zip -qry Reloc-1.0.7-unsigned.ipa Payload
-          ls -la Reloc-1.0.7-unsigned.ipa
+          zip -qry Reloc-1.0.6-unsigned.ipa Payload
+          ls -la Reloc-1.0.6-unsigned.ipa
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ github.run_number }}
-          files: src/Reloc-1.0.7-unsigned.ipa
+          files: src/Reloc-1.0.6-unsigned.ipa
